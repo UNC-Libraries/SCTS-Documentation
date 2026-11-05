@@ -374,6 +374,7 @@ This is a balancing act of centering what we know about Black people without mis
 * Confederate States of America--Social conditions.
 * Domestic terrorism—United States—History—19th century. (for Reconstruction era violence)
 * Enslaved persons--(Geographic location)--Registers.
+* Enslavers--(Geographic location)
 * Plantations--(Geographic location).
 * Slave bills of sale--(Geographic location).
 * Slave records--(Geographic location).
