@@ -745,6 +745,7 @@ Make sure to add a Top Container and at least one Child Type and Child Indicator
   - **Top Container:** If Image Box IB-90001/1 already exists, begin typing it into the Top Container field. The box should appear as an option that you can select. If it does not already exist, click on “Create,” enter "Image Box" into the "Container Type" field and "IB-90001/1" into the "Indicator" field. You can scan the barcode at this time, but it’s not necessary to do so – it's easy to go back and do that later.
   - **Child Type:** Image Folder
   - **Child Indicator:** PF-90001/1
+    -If you are entering a range, please format it like this: PF-90001/1 -- 2 (number, space, dash, dash, space, number).    
   - You can also enter **grandchild** information if needed
 
 <img width="585" height="228" alt="Picture29" src="https://github.com/user-attachments/assets/5c5dd44d-1319-4f4b-8af3-19e46e571e47" />
@@ -803,13 +804,16 @@ Here’s the fields you are most likely to use (note that many of the fields hav
   - Top Container type (Column AU): Most likely "Document Case," "Record Carton," "Image Box," or "Oversize Box."
     - Make sure to capitalize the "D" and "C" in “Document Case” and the "R" and "C" in "Record Carton."
   - **Top Container Indicator (Column AV):** The container number.
+     
   - **Barcode (Column AW)**: DON'T enter this information here. It tends to cause problems. The stacks manager (Margaret) will enter it later (see <a href="https://github.com/UNC-Libraries/SCTS-Documentation/blob/main/Labelling%20and%20Putting%20Stuff%20Away.md#linking-locations-in-archivesspace">Linking to Locations in ArchivesSpace</a>)
   - **Child type (Column AX):** Subcontainer type, if used. Most likely “folder,” “Image Folder,” or “Oversize Paper.”
     - In most cases, you will capitalize the first letter of each word ("Image Folder," "Oversize Paper," etc.)
     - There are two exceptions: ```folder``` and ```box``` (and you're probably not going to use "box.")
   - **Child indicator (Column AY):** The subcontainer (folder, image folder, etc.) number.
+    - If you are entering a range, please format it like this: 1 -- 2 (number, space, dash, dash, space, number).  
   - **Grandchild type (Column AZ):** The sub-subcontainer type, if used. Most likely "Image," or "Oversize Paper."
   - **Grandchild indicator (Column BA):** The sub-subcontainer (image, oversize paper, etc.) number.
+    - If you are entering a range, please format it like this: 1 -- 2 (number, space, dash, dash, space, number).  
 
 - **Notes (Columns ED-GE):**
   - **Access Restrictions (Column EG):** Add as applicable.
