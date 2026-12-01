@@ -31,21 +31,22 @@ Additional Resources from UNC Libraries:
 ### Creation of datasets with names of enslaved people: 2026
 
 * Eno Primitive Baptist Church Record Book: in progress)
+* [299. Peter Wilson Hairston Papers](https://finding-aids.lib.unc.edu/catalog/00299): in progress
 * [1896. Robert Wilson Account Books](https://finding-aids.lib.unc.edu/catalog/01896): in progress
 * [1095. Francis Terry Leak](https://finding-aids.lib.unc.edu/catalog/01095): in progress; Mellon Project
 * [4370. Neal Family Papers](https://finding-aids.lib.unc.edu/catalog/04370): in progress; Mellon Project
 * [33. Avery Family of North Carolina Papers](https://finding-aids.lib.unc.edu/catalog/00033): in progress
 * [1963. Manuel Fetter Account Book](https://finding-aids.lib.unc.edu/catalog/01963): in progress; Mellon Project
 
-
 ### Finding aids remediation: 2026-2027
-
+* [4083. Polly Mira Avery Sumney](https://finding-aids.lib.unc.edu/catalog/04083): updated abstract, subject headings, biographical note, collection overview, and contents list
 * [4643. Foscue Family Papers](https://finding-aids.lib.unc.edu/catalog/04643): updated abstract, subject headings, biographical note, collection overview, and contents list; Mellon Project.
 * [4643. Knox Family Papers](https://finding-aids.lib.unc.edu/catalog/05553): updated abstract, subject headings, biographical note, collection overview, and contents list.
   
 ### Finding aids remediation: 2025-2026
 The following remediation projects were prompted by a Wilson Library staff project to improve access to the interrelated Hairston and Wilson collections:
 
+* [299. Peter Wilson Hairston Papers](https://finding-aids.lib.unc.edu/catalog/00299): in progress
 * [1896. Robert Wilson Account Books](https://finding-aids.lib.unc.edu/catalog/01896): in progress
 * [1518. Elizabeth Seawell Hairston Hairston Papers](https://finding-aids.lib.unc.edu/catalog/01518): updated abstract, subject headings, biographical note, collection overview, contents list, related collections
 * [1148. Robert Hairston Papers](https://finding-aids.lib.unc.edu/catalog/01148): updated abstract, subject headings, biographical note, collection overview, contents list, related collections.
@@ -61,6 +62,7 @@ The following remediation projects were prompted by Wilson Library researchers o
 * [5778. Brock Family Papers](https://finding-aids.lib.unc.edu/catalog/05778): updated abstract, subject headings, biographical note, collection overview, contents list.
 * [5067. Sam Thomas Papers](https://finding-aids.lib.unc.edu/catalog/05067): updated abstract, subject headings, biographical note, collection overview, contents list.
 * [3272. Beverly Hutchinson Papers](https://finding-aids.lib.unc.edu/catalog/03272): updated abstract, subject headings, biographical note, collection overview, contents list.
+* [835. John DeBerniere Hooper Papers](https://finding-aids.lib.unc.edu/catalog/00835): updated abstract, subject headings, biographical note, collection overview, contents list.
          
 
 
