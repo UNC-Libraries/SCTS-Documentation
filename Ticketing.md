@@ -3,7 +3,7 @@ Updated March 2026.
 # Overview
 
 - [Overview](#overview)
-- [TDX links](#tdx links)
+- [TDX links](#tdx-links)
 - [JIRA](#jira)
   - [Submitting a Ticket](#submitting-a-ticket)
   - [SC Board](#sc-board)
