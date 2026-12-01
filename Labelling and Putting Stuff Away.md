@@ -1,4 +1,6 @@
-Updated August 2025
+Updated December 2026
+
+**Technical Services staff should submit a request via the Physical Processing planner for labeling, barcoding, and shelving.**
 
 # Overview
 
@@ -12,13 +14,14 @@ Updated August 2025
 
 # Labels
 
-_Updated May 2021_
+_Updated December 2026_
 
-Below is information on box and item labels used at Wilson Library. Label types covered include:
+Below is information on box and item labels used at Wilson Library. 
+
+Label types covered include:
 
 -[Box labels](#box-labels)  
 -[Oversize volume (SV-)](#oversize-volume-sv-collection-numberitem-number)  
--[Wrapped volume](#wrapped-volume)  
 -[Oversized papers (OP-), oversize paper folders (OPF-)](#oversized-papers-oversize-paper-folders-opf-collection-numberitem-number)  
 -[Photograph album (PA-)](#photograph-album-pa-collection-numberitem-number)  
 
@@ -40,7 +43,7 @@ Manuscript box labels include:
 
 - Once shelved, hand-write shelf coordinates in bottom-left corner (Example: Red U10b3) 
 
-The current box label template can be found on the G drive at G:\wilson\ts\archival\labels\Box Labels OneLibrary newtemp.  You can overwrite the existing labels so your labels will have the correct information about the collection you're working on.  I don't tend to save changes I make to the labels template, but you can if you want.  Just be aware other people use the template, too, so it might not be the same next time you open it. 
+The current box label template can be found via the Library Sharepoint site: My Sites > My Departments >Wilson Technical Services > SCTS dept from G drive > Box Labels OneLibrary template.  You can overwrite the existing labels so your labels will have the correct information about the collection you're working on.  I don't tend to save changes I make to the labels template, but you can if you want.  Just be aware other people use the template, too, so it might not be the same next time you open it. 
 
 If you need to make more pages of labels in the template, you can copy all the cells on a page, right-click at the bottom of the page, and click "Keep Original Table Formatting" under "Paste Options" in the menu that comes up. 
 
@@ -49,6 +52,7 @@ If you need to make more pages of labels in the template, you can copy all the c
 The physical labels this template is meant for are foil-backed labels from University Products.  They come in shrink-wrapped packs with pieces of cardboard in the front and back of the stack of labels.  The sheets themselves are unmarked, but there is a sticker on the pack that says "FOILBACK LASER LABELS 6LBL/SH" "SIZE 3"X4"".  If you're still not sure, ask someone if you've got the right ones. 
 
 **Example (Paige box)**
+Paige boxes should have a label on the front of the box and the left short end of the box (the same side as the barcode)
 ![Example of the finished label on a Paige box](https://user-images.githubusercontent.com/58087302/79389853-b20a3480-7f3c-11ea-81ee-c94e8806befc.jpeg "Example of the finished label on a Paige box")
 
 **Example (Hollinger)**
@@ -87,7 +91,9 @@ Long side:
 
 Please note that these are "condensed" labels as discussed above.
 
-### Wrapped volume
+### Wrapped volume [deprecated]
+
+**We don't do this anymore! All oversize volumes should go into a box. Preservation & Conservation Services can make a box if needed.**
 
 Here is a wrapped volume (doesn't need a label, just needs unique ID written on it as described in the Physical Processing section). 
 
