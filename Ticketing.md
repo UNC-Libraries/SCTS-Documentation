@@ -28,9 +28,11 @@ We are replacing our Wilson TS Help Ticket google form with two new systems: JIR
   - Archival Planner: Internal archival requests to merge/push GIT branches, blue sheets for new processing, and List2Proc additions will be submitted via a microsoft form and tracked via a microsoft planner.
 
 # TDX links
--[Ticket form](https://tdx.unc.edu/TDClient/33/Portal/Requests/ServiceOffering/389/Library-Services/Request)
--[Training videos](https://learn.teamdynamix.com/TDClient/129/ITPortal/KB/Article/623/Using-Work-Management)
--[Managing notifications](https://tdx.unc.edu/TDClient/33/Portal/KB/Article/343/TeamDynamix-Adjust-Group-Settings#AdjustGroupNotifications)
+[Ticket form](https://tdx.unc.edu/TDClient/33/Portal/Requests/ServiceOffering/389/Library-Services/Request)
+
+[Training videos](https://learn.teamdynamix.com/TDClient/129/ITPortal/KB/Article/623/Using-Work-Management)
+
+[Managing notifications](https://tdx.unc.edu/TDClient/33/Portal/KB/Article/343/TeamDynamix-Adjust-Group-Settings#AdjustGroupNotifications)
  
 # JIRA
 ## Submitting a Ticket
