@@ -3,6 +3,7 @@ Updated March 2026.
 # Overview
 
 - [Overview](#overview)
+- [TDX links](#tdx links)
 - [JIRA](#jira)
   - [Submitting a Ticket](#submitting-a-ticket)
   - [SC Board](#sc-board)
@@ -28,7 +29,7 @@ We are replacing our Wilson TS Help Ticket google form with two new systems: JIR
 
 # TDX links
 
-[Managing notifications] (https://tdx.unc.edu/TDClient/33/Portal/KB/Article/343/TeamDynamix-Adjust-Group-Settings#AdjustGroupNotifications)
+[Managing notifications](https://tdx.unc.edu/TDClient/33/Portal/KB/Article/343/TeamDynamix-Adjust-Group-Settings#AdjustGroupNotifications)
  
 # JIRA
 ## Submitting a Ticket
